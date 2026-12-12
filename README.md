@@ -43,3 +43,8 @@ I enjoy solving challenging problems, learning new concepts, and improving my pr
 ---
 
 ⭐ Thanks for visiting my profile!
+---
+
+## 📂 My Repositories
+
+- [Competitive Programming](https://github.com/BardiaGhafouri/Competitive-Programming) — My C++ solutions from Codeforces, CSES, AtCoder, and LeetCode.
